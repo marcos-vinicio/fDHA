@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "fDHA (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "fDHA (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
